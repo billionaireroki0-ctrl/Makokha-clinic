@@ -1,0 +1,6 @@
+{
+  "name": "Makokha Medical Centre",
+  "description": "Your Health is Our Priority — Book a doctor in seconds on WhatsApp with 24/7 emergency care, outpatient services, and community health outreach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
